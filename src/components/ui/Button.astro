@@ -1,0 +1,15 @@
+---
+const { variant = "primary", size, href, children } = Astro.props;
+const baseClass = "inline-flex items-center justify-center font-mono font-medium transition-colors duration-200 text-sm tracking-wider";
+const sizeClass = size === "lg" ? "px-8 py-3" : "px-6 py-2.5";
+const variantClass = variant === "primary"
+  ? "bg-neon-purple text-white hover:bg-neon-purple/90"
+  : "border border-neon-purple/50 text-neon-purple hover:bg-neon-purple/10";
+const tag = href ? "a" : "button";
+---
+
+{
+  tag === "a"
+    ? <a href={href || undefined} class={`${baseClass} ${sizeClass} ${variantClass}`}><slot /></a>
+    : <button class={`${baseClass} ${sizeClass} ${variantClass}`}><slot /></button>
+}

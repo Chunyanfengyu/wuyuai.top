@@ -1,0 +1,82 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Button from "../components/ui/Button.astro";
+---
+
+<BaseLayout title="功能">
+  <section class="py-16 sm:py-24">
+    <div class="max-w-[1080px] mx-auto px-6 sm:px-12">
+      <div class="section-border pb-8 mb-8">
+        <h1 class="text-3xl font-bold text-white mb-2">// 功能介绍</h1>
+        <p class="text-gray-400 text-sm">物语 AI 的核心能力，为深度情感陪伴而设计。</p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-px bg-white/10 border border-white/10 mb-8">
+        <div class="bg-midnight p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-8 items-center">
+          <div>
+            <span class="font-mono text-xs text-neon-purple mb-2 block">[01]</span>
+            <h2 class="text-xl font-bold text-white mb-3">自定义角色</h2>
+            <p class="text-sm text-gray-400 leading-relaxed">从性格、背景故事到说话风格，你可以自由定义角色的一切。想要一个温柔贴心的倾听者？还是毒舌但可靠的朋友？一切由你决定。</p>
+          </div>
+          <div class="border border-white/10 p-6 bg-deepgray">
+            <pre class="text-xs text-gray-500 font-mono">
+<span class="text-neon-purple">角色设定</span>
+├── 姓名: 小夜
+├── 性格: 温柔 / 细心
+├── 背景: 图书馆管理员
+├── 风格: 轻声细语
+└── 记忆: 长期开启</pre>
+          </div>
+        </div>
+        <div class="bg-midnight p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-8 items-center">
+          <div>
+            <span class="font-mono text-xs text-neon-cyan mb-2 block">[02]</span>
+            <h2 class="text-xl font-bold text-white mb-3">长期记忆</h2>
+            <p class="text-sm text-gray-400 leading-relaxed">角色记得你们之间的每一段对话。你提到过喜欢的歌手、讨厌的食物、最近遇到的烦心事——她/他都会记得，像真正的朋友一样。</p>
+          </div>
+          <div class="border border-white/10 p-6 bg-deepgray">
+            <pre class="text-xs text-gray-500 font-mono">
+<span class="text-neon-cyan">记忆片段</span>
+├── 上次提到: 猫丢了
+├── 后续: "找到它了吗？"
+├── 情绪状态: 担心
+└── 话题偏好: 音乐 / 电影</pre>
+          </div>
+        </div>
+        <div class="bg-midnight p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-8 items-center">
+          <div>
+            <span class="font-mono text-xs text-neon-purple mb-2 block">[03]</span>
+            <h2 class="text-xl font-bold text-white mb-3">主动对话</h2>
+            <p class="text-sm text-gray-400 leading-relaxed">角色会主动发起对话。早上问好、晚上道晚安、分享有趣的见闻——不再是你问一句它答一句，而是真正有温度的互动。</p>
+          </div>
+          <div class="border border-white/10 p-6 bg-deepgray">
+            <pre class="text-xs text-gray-500 font-mono">
+<span class="text-neon-purple">主动消息</span>
+[08:00] 早安～今天天气不错
+[12:30] 午饭吃了吗？别饿着
+[22:00] 早点休息，晚安🌙</pre>
+          </div>
+        </div>
+        <div class="bg-midnight p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-8 items-center">
+          <div>
+            <span class="font-mono text-xs text-neon-cyan mb-2 block">[04]</span>
+            <h2 class="text-xl font-bold text-white mb-3">微信机器人接入</h2>
+            <p class="text-sm text-gray-400 leading-relaxed">支持微信机器人接入，无需打开 APP 就能和角色聊天。在你最常用的聊天软件里，多一个随时在线的朋友。</p>
+          </div>
+          <div class="border border-white/10 p-6 bg-deepgray">
+            <pre class="text-xs text-gray-500 font-mono">
+<span class="text-neon-cyan">微信集成</span>
+├── 消息实时推送
+├── 语音消息支持
+├── 图片识别理解
+└── 群聊/私聊双模式</pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <Button variant="primary" size="lg" href="/payment">立即开通 →</Button>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
